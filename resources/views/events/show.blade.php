@@ -15,10 +15,8 @@
       <div class="lg:col-span-2">
         <div class="card bg-base-100 shadow">
           <figure>
-            <img src="{{ $event->gambar
-      ? asset('images/events/' . basename($event->gambar))
-      : asset('images/events/rock-concert.svg') }}"
-  }}" alt="{{ $event->judul }}" class="w-full h-96 object-cover" />
+            <img src="{{ $event->gambar_url }}"
+              alt="{{ $event->judul }}" class="w-full h-96 object-cover" />
           </figure>
           <div class="card-body">
             <div class="flex justify-between items-start gap-4">
